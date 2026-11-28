@@ -1,0 +1,33 @@
+# STS / Eclipse workspace
+.metadata/
+.postman/
+.classpath
+.project
+.settings/
+.sts4-cache/
+
+# Java / Maven
+*.class
+**/target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Local database files
+**/data/*.db
+**/data/*.trace.db
+**/data/*.lock.db
+
+# Logs
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db

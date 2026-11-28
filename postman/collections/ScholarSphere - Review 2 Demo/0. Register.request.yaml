@@ -1,0 +1,14 @@
+$kind: http-request
+description: ""
+url: http://localhost:8081/api/auth/register
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"username\": \"dinesh\",\r
+
+    \  \"password\": \"123456\"\r
+
+    }"
+order: 778700175482186

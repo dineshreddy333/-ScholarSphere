@@ -1,0 +1,20 @@
+$kind: http-request
+description: ""
+url: http://localhost:8082/api/access
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \  \"userId\": 1,\r
+
+    \  \"contentId\": 3,\r
+
+    \  \"accessStatus\": \"ALLOWED\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_1cq2}}"
+order: 4344195112475462

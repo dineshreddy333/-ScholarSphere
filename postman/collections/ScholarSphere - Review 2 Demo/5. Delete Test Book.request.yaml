@@ -1,0 +1,9 @@
+$kind: http-request
+description: ""
+url: http://localhost:8080/content-service/api/content/7
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0jh0}}"
+order: 4171384092475984

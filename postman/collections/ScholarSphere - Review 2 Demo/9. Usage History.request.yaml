@@ -1,0 +1,9 @@
+$kind: http-request
+description: ""
+url: http://localhost:8084/api/usage
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_1bz9}}"
+order: 4435363008431701

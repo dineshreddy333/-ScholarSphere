@@ -1,0 +1,20 @@
+$kind: http-request
+description: ""
+url: http://localhost:8080/content-service/api/content/5
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Review Demo Book - Updated\",\r
+
+    \  \"type\": \"BOOK\",\r
+
+    \  \"author\": \"Demo Author\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_1bz9}}"
+order: 4015675326599536

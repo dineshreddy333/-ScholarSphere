@@ -1,0 +1,9 @@
+$kind: http-request
+description: ""
+url: http://localhost:8080/content-service/api/content/instance
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_1bz9}}"
+order: 4323003629482535
